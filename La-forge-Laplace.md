@@ -200,7 +200,7 @@ Chaque étape renvoie à l'endroit où vit sa règle, pour ne pas la recopier ic
 
    | Workflow | Réglage |
    |---|---|
-   | Auto-add to project | un par dépôt, filtre `is:issue,pr is:open`. 5 au plus avec Pro, d'après les utilisateurs qui l'ont mesuré, celui créé par défaut compris |
+   | Auto-add to project | un par dépôt, filtre `is:issue,pr is:open`. Avec Pro et l'ajout des sous-issues actif, le cinquième dépôt a été refusé : 4 dépôts au plus |
    | Auto-add sub-issues to project | actif |
    | Item added to project | filtre `is:pr`, statut To review |
    | Item reopened | filtre `is:issue`, statut Ready |
@@ -235,7 +235,7 @@ Chaque étape renvoie à l'endroit où vit sa règle, pour ne pas la recopier ic
 | `.github` | tout | rien |
 | LplKernel | étiquettes, CI réparée | réglages, sécurité et règle de `main` après la décision sur les releases ; sa propre copie du code de conduite masque celle de `.github` |
 | LplPlugin | étiquettes, CI réparée | comme LplKernel, plus un job qui construit et lance les tests |
-| LplKnowledge | fichiers d'accueil hérités | etabli complet, et un ajout automatique vers le projet |
+| LplKnowledge | fichiers d'accueil hérités | etabli complet ; ses items entrent par forgeron ou à la main, faute de place pour un cinquième ajout automatique |
 | LplAssistant | rien, il appartient à un autre compte | ses items entrent par forgeron ou à la main |
 
 Et pour l'ensemble : le domaine « project » d'etabli, des releases et des versions dérivées des titres de PR,
